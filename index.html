@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>login</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container active" id="login_screen">
+      <div class="head">
+        <img src="./assets/image.png" alt="" />
+        <h2>Welcome Back</h2>
+        <p>Enter your identical</p>
+      </div>
+      <div class="body">
+        <label for="">Username</label>
+        <input type="text" placeholder="username" />
+        <label for="">Password</label>
+        <input type="password" placeholder="password" />
+        <div class="forgot_password">
+          <p><a href="">forget password ?</a></p>
+        </div>
+        <button>Login</button>
+        <p>
+          don't have an account ?
+          <a href="#" onclick="show_register() ">register</a>
+        </p>
+      </div>
+    </div>
+    <div class="container" id="register_screen">
+      <div class="head">
+        <img src="./assets/image.png" alt="" />
+        <h2>Register Now</h2>
+        <p>Enter your identical</p>
+      </div>
+      <div class="body">
+        <div class="group-input">
+          <div class="input-field">
+            <label for="">last_name</label>
+            <input type="text" placeholder="first_name" />
+          </div>
+          <div class="input-field">
+            <label for="">first_name</label>
+            <input type="text" placeholder="last_name" />
+          </div>
+        </div>
+        <label for="">Username</label>
+        <input type="text" placeholder="username" />
+        <label for="">Password</label>
+        <input type="password" placeholder="password" />
+        <button>register</button>
+        <p>
+          already have an account ?
+          <a href="#" onclick="show_login()">login</a>
+        </p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
